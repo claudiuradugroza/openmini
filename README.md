@@ -30,7 +30,7 @@ Această secțiune descrie starea reală a codului, pe lângă planurile din sec
 
 - Calea validată este Qwen3-0.6B dense F32 din safetensors. MoE, quantizare Q4_0/Q4_K_M, GGUF, DeltaNet, speculative decoding, GPU, memory planner, RAG, LoRA, memorie L0–L3, language packs și provideri externi sunt planuri/scaffold-uri, nu funcționalitate validată.
 - `/connect` din CLI este placeholder; providerii externi nu sunt conectați.
-- `llm/model.safetensors` (~1.5 GB) nu este comitat în acest repo; se adaugă ulterior (de exemplu Git LFS). `llm/tokenizer.json` (~11 MB) și celelalte fișiere mici pot fi comitate.
+- `llm/model.safetensors` (~1.5 GB) nu este comitat în acest repo și este ignorat în `.gitignore`; când vrei să-l adauge, elimină acea linie (sau folosește `git add -f`) și adaugă-l prin Git LFS. `llm/tokenizer.json` (~11 MB) și celelalte fișiere mici sunt deja comitate.
 - Dimensiunea vocabularului din tokenizer (151669) diferă de cea din model (151936); generarea funcționează, dar alinierea ID-urilor `151669..151935` trebuie validată dacă se folosesc token-uri speciale suplimentare.
 
 ---
