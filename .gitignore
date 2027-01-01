@@ -1,0 +1,11 @@
+# Build artifacts
+*.exe
+*.exe~
+*.log
+server.log
+
+# Large model weights — add later via Git LFS
+llm/model.safetensors
+
+# Local temp/debug
+*.tmp
